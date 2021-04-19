@@ -1,0 +1,2 @@
+# Atividade 0
+Escolha um problema que exija planejamento para solução. O problema precisa ser completamente observável, discreto, determinístico, sequencial e de agente único. Como se trata de problemas simples e específicos, tipicamente, jogos são a melhor opção.
