@@ -7,3 +7,9 @@ Com base nos elementos de jogo (peças, jogador, inimigos, paredes, alvos, destr
 * Exemplifique o emprego da linguagem com três cadeias válidas: um estado inicial do jogo, um estado intermediário qualquer, um possível estado objetivo.
 * Esboce uma representação visual (tela de jogo) para cada um desses estados.
 * Registre toda essa produção na documentação wiki do jogo.
+
+# Atividade 2 
+Ilustre um subconjunto do espaço de estados de seu jogo. Para tal, siga o roteiro:
+* Crie outra linguagem, agora para representar ações possíveis para o jogador. Explique em prosa o que representa cada ação, e indique as restrições para aplicação de cada uma.
+* Utilizando grafos, represente o espaço de estados de seu jogo a partir de um estado inicial, indique todas as ações válidas para este primeiro estado, e também para seus filho, mas se restrinja a no máximo 10 vértices para este grafo.
+* Repita a atividade, porém agora partindo de um estado objetivo qualquer, caminhando no sentido inverso das ações.
