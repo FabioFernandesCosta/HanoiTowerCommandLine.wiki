@@ -18,3 +18,6 @@ Ilustre um subconjunto do espaço de estados de seu jogo. Para tal, siga o rotei
 Com o jogo implementado e jogável, crie novas implementações de agentes, agora automatizados. Crie uma implementação para cada algoritmo, de busca cega, a seguir:
 * BFS;
 * DFS;
+
+# Atividade 4
+Implemente um seletor de jogador no início de seu jogo, que permite escolher qual dos agentes jogará a partida a começar.
