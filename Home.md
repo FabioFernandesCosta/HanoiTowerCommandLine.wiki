@@ -31,6 +31,8 @@ Fonte = https://www.ibilce.unesp.br/Home/Departamentos/Matematica/labmat/torre_d
 # AGENTES
 
 ## BFS
+Inicialmente o agente BFS recebe o estado inicial do jogo (todos os discos na primeira torre) e o atribui a um nó inicial, esse nó é colocado numa lista de estados a serem avaliados. após isso, a primeira coisa feita é buscar o objetivo baseando-se na quantidade de discos. Então em seguida inicia-se o looping responsável por encontrar a solução, enquanto houver estados a serem avaliados o BFS ficará preso nesse looping. Dentro do looping, o primeiro valor da lista de estados a serem avaliados será retirado de la e verificado se atende a condição de vitória, se a condição não for atendida, será colocado em uma lista de estados fechados, durante esse processo, os estados filhos desse estado serão gerados, também na forma de um nó e colocados no final da lista de estados a serem avaliados, se um estado puder ser gerado a partir de mais de um estado, será considerado apenas a primeira forma como foi gerado, assim impedindo o agente de andar em círculos. A lista de estados a serem avaliados funciona como uma fila, primeiro a entrar, primeiro a sair.
+Quando a condição de vitória é atendida, um outro looping se inicia, esse looping inicia no nó que atingiu a condição de vitória, descobre a jogada que o gerou e descobre o nó de onde ele surgiu e repete esse processo nele, isso vai se repetindo até que ele chegue ao nó que não tem nó pai, ou seja, o nó inicial, nesse ponto o caminho tomado nesse looping é obtido e o BFS completou seu objetivo.
 
 ## DFS
 
